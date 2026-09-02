@@ -7,7 +7,7 @@ public class SearchResponse {
 
     public int PerPage { get; set; }
     public int TotalPages { get; set; }
-    public int TotalNum { get; set; }
+    public int? TotalNum { get; set; }
     public int RowNum { get; set; }
     public int Truncated { get; set; }
     public int StartNum { get; set; }

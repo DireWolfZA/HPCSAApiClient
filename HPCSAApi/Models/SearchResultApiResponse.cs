@@ -29,7 +29,7 @@ public class SearchResultApiResponse {
     [JsonPropertyName("total_pages")]
     public int TotalPages { get; set; }
     [JsonPropertyName("total_num")]
-    public int TotalNum { get; set; }
+    public int? TotalNum { get; set; }
     [JsonPropertyName("row_num")]
     public int RowNum { get; set; }
     [JsonPropertyName("truncated")]

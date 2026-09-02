@@ -51,14 +51,14 @@ public class RegisterSearch : IRegisterSearch {
         };
 
         var headers = response.Headers.ToDictionary(h => h.Heading);
-        var titleOrder = headers["Title"].Order;
-        var surnameOrder = headers["Surname"].Order;
-        var firstnameOrder = headers["Fullname"].Order;
-        var registrationNumberOrder = headers["Registration"].Order;
-        var cityOrder = headers["City"].Order;
-        var postalCodeOrder = headers["Postal Code"].Order;
-        var categoryOrder = headers["Category"].Order;
-        var statusOrder = headers["Status"].Order;
+        int titleOrder = headers["Title"].Order;
+        int surnameOrder = headers["Surname"].Order;
+        int firstnameOrder = headers["Fullname"].Order;
+        int registrationNumberOrder = headers["Registration"].Order;
+        int cityOrder = headers["City"].Order;
+        int postalCodeOrder = headers["Postal Code"].Order;
+        int categoryOrder = headers["Category"].Order;
+        int statusOrder = headers["Status"].Order;
 
         if (response.Data != null)
             foreach (var result in response.Data)
