@@ -50,6 +50,9 @@ public class RegisterSearch : IRegisterSearch {
             NotDict = response.NotDict,
         };
 
+        if (response.Headers?.Count == 0)
+            return rtn;
+
         var headers = response.Headers.ToDictionary(h => h.Heading);
         int titleOrder = headers["Title"].Order;
         int surnameOrder = headers["Surname"].Order;
